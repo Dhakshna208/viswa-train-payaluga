@@ -1,0 +1,26 @@
+{
+  "name": "railbook",
+  "version": "1.0.0",
+  "description": "RailBook MERN stack train search application with RapidAPI IRCTC integration and MongoDB caching",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix server start",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build"
+  },
+  "keywords": [
+    "railbook",
+    "train",
+    "mern",
+    "irctc",
+    "rapidapi"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
